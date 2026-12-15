@@ -9,7 +9,7 @@ class Student {
     Student() {
     }
 
-    Student(String name, int rollNumber, int age) {
+    public Student(String name, int rollNumber, int age) {
         this.name = name;
         this.rollNumber = rollNumber;
         this.age = age;
